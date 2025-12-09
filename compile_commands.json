@@ -1,0 +1,47 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "obj/compress_main.o",
+      "src/compress_main.c"
+    ],
+    "directory": "/Users/alan/dev/assignment4_compression",
+    "file": "/Users/alan/dev/assignment4_compression/src/compress_main.c",
+    "output": "/Users/alan/dev/assignment4_compression/obj/compress_main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "obj/bmp.o",
+      "src/bmp.c"
+    ],
+    "directory": "/Users/alan/dev/assignment4_compression",
+    "file": "/Users/alan/dev/assignment4_compression/src/bmp.c",
+    "output": "/Users/alan/dev/assignment4_compression/obj/bmp.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "obj/huffman.o",
+      "src/huffman.c"
+    ],
+    "directory": "/Users/alan/dev/assignment4_compression",
+    "file": "/Users/alan/dev/assignment4_compression/src/huffman.c",
+    "output": "/Users/alan/dev/assignment4_compression/obj/huffman.o"
+  }
+]

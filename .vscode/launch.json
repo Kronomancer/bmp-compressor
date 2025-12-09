@@ -1,0 +1,34 @@
+{
+        // Use IntelliSense to learn about possible attributes.
+        // Hover to view descriptions of existing attributes.
+        // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+        "version": "0.2.0",
+        "configurations": [
+                {
+                        "name": "Launch Compress",
+                        "type": "cppdbg",
+                        "request": "launch",
+                        "program": "${workspaceFolder}/compress",
+                        "args": ["./images/example.bmp", "10"],
+                        "stopAtEntry": false,
+                        "cwd": "${workspaceFolder}",
+                        "environment": [],
+                        "externalConsole": false,
+                        "MIMode": "lldb",
+                        "preLaunchTask": "make all"
+                },
+                {
+                        "name": "Launch Decompress",
+                        "type": "cppdbg",
+                        "request": "launch",
+                        "program": "${workspaceFolder}/decompress",
+                        "args": ["wolf.zap", "wolf_decompressed.bmp"],
+                        "stopAtEntry": false,
+                        "cwd": "${workspaceFolder}",
+                        "environment": [],
+                        "externalConsole": false,
+                        "MIMode": "lldb",
+                        "preLaunchTask": "make all"
+                }
+        ]
+}

@@ -1,0 +1,15 @@
+{
+        "makefile.launchConfigurations": [
+                {
+                        "cwd": "/Users/alan/dev/assignment4_compression",
+                        "binaryPath": "/Users/alan/dev/assignment4_compression/compress",
+                        "binaryArgs": []
+                },
+                {
+                        "cwd": "/Users/alan/dev/assignment4_compression",
+                        "binaryPath": "/Users/alan/dev/assignment4_compression/program",
+                        "binaryArgs": []
+                }
+        ],
+        "C_Cpp.default.configurationProvider": "ms-vscode.makefile-tools"
+}
