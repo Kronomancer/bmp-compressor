@@ -58,15 +58,21 @@ int main(int argc, char **argv)
 
         BYTE compressed_red[image.info.biSizeImage + 1000];
         size_t bit_count_red;
-        compress_bitmap(compressed_red, &bit_count_red, &image, code_table_red, RED);
 
         BYTE compressed_blue[image.info.biSizeImage + 1000];
         size_t bit_count_blue;
-        compress_bitmap(compressed_blue, &bit_count_blue, &image, code_table_blue, BLUE);
 
         BYTE compressed_green[image.info.biSizeImage + 1000];
         size_t bit_count_green;
+
+        memset(compressed_red,   0, image.info.biSizeImage + 1000);
+        memset(compressed_green, 0, image.info.biSizeImage + 1000);
+        memset(compressed_blue,  0, image.info.biSizeImage + 1000);
+
+        compress_bitmap(compressed_red, &bit_count_red, &image, code_table_red, RED);
+        compress_bitmap(compressed_blue, &bit_count_blue, &image, code_table_blue, BLUE);
         compress_bitmap(compressed_green, &bit_count_green, &image, code_table_green, GREEN);
+
         
         struct ZapHeader zih;
         zih.bit_count_blue = bit_count_blue;

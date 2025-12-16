@@ -292,7 +292,7 @@ void read_zap_file(char *filename, struct ZapHeader *zih, struct Image *image, s
 }
 
 BYTE get_bit(BYTE *bit_array, size_t *curr_bit) {
-        BYTE curr_byte = *curr_bit / 8;
+        size_t curr_byte = *curr_bit / 8;
         BYTE bit_position = *curr_bit % 8;      // 0-indexed
 
         BYTE shift_amount = 7 - bit_position;
